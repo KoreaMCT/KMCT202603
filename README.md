@@ -67,3 +67,9 @@
 ## 🙌 마무리
 - 온라인 수다에 함께해 주신 모든 분들께 감사드립니다.
 - 다음 오프라인/온라인 모임에서도 반갑게 뵙겠습니다.
+
+<img width="800" height="453" alt="image" src="https://github.com/user-attachments/assets/92314fe7-367d-49e1-b2f7-262cfb76295d" />
+
+<img width="1308" height="998" alt="image" src="https://github.com/user-attachments/assets/77d56b46-6e27-4377-9101-da5c24c9f127" />
+
+
